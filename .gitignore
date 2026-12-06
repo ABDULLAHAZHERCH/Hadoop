@@ -1,0 +1,7 @@
+# Exclude large generated datasets (>100MB GitHub limit)
+milestone2/movie_avg_ratings.txt
+milestone3/positive.json
+milestone3/negative.json
+milestone3/neutral.json
+__pycache__/
+*.pyc
